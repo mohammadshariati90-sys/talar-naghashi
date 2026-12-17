@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#302319"><meta name="description" content="تالار نقاشی آثار هنری؛ سفری در میان قاب‌ها، خاطره‌ها و رنگ‌ها.">
+<title>تالار نقاشی | گالری آثار هنری</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+ <a class="brand" href="#"><span class="brand-mark">م</span><span><b id="siteName">تالار نقاشی</b><small>گالری هنر و خیال</small></span></a>
+ <nav><a href="#gallery">گالری آثار</a><a href="#about">درباره هنرمند</a><a href="#contact">ارتباط</a></nav>
+ <div class="top-actions"><label class="scale-label" for="siteScale">اندازه نمایش</label><select id="siteScale" aria-label="اندازه نمایش سایت"><option value="25">۲۵٪</option><option value="50">۵۰٪</option><option value="75">۷۵٪</option><option value="100" selected>۱۰۰٪</option><option value="125">۱۲۵٪</option><option value="150">۱۵۰٪</option></select></div>
+</header>
+<main id="siteCanvas">
+<section class="hero">
+ <div class="hero-ornament">✦　❧　✦</div>
+ <p class="eyebrow">گالری شخصی آثار هنری</p>
+ <h1 class="nastaliq" id="heroTitle">هر قاب، پنجره‌ای به جهانی دیگر</h1>
+ <p id="heroSubtitle">به تالاری کوچک از رنگ‌ها، خاطره‌ها و روایت‌های تصویری خوش آمدید.</p>
+ <a class="scroll-cue" href="#gallery">گشت‌وگذار در آثار <span>↓</span></a>
+</section>
+<section class="gallery-section" id="gallery">
+ <div class="section-heading"><div><span class="eyebrow">THE COLLECTION</span><h2 class="nastaliq">تالار قاب‌ها</h2><p>آثاری آویخته بر دیوارهای زمان</p></div><button class="museum-launch" id="enterMuseum"><span>↗</span> ورود به تالار نقاشی</button></div>
+ <div class="gallery-grid" id="galleryGrid" aria-live="polite"></div>
+ <p class="wall-note">«هر اثر، دری است به جهانی که تنها با نگاه می‌توان وارد آن شد.»</p>
+</section>
+<section class="about-section" id="about"><div class="about-card"><span class="eyebrow">ABOUT THE ARTIST</span><h2 class="nastaliq">روایت هنرمند</h2><p id="aboutText">همان لحظه‌ای که کلمات از بیان احساس عاجز می‌شوند، رنگ‌ها آغاز به سخن گفتن می‌کنند. این مجموعه، گوشه‌ای از جهان شخصی من است؛ جایی میان خاطره، خیال و زندگی.</p></div></section>
+<section class="contact-section" id="contact"><span class="eyebrow">GET IN TOUCH</span><h2 class="nastaliq">برای گفت‌وگو و همکاری</h2><p id="contactText">برای سفارش اثر یا همکاری هنری، خوشحال می‌شوم پیام شما را دریافت کنم.</p><a id="emailLink" href="mailto:hello@atelier.art">ارسال پیام <span>←</span></a></section>
+</main>
+<footer><span id="footerName">تالار نقاشی</span><span>ساخته‌شده برای روایت تصویرها</span></footer>
+
+<!-- 3D museum -->
+<div class="museum" id="museum" aria-hidden="true">
+ <div class="museum-top"><div><b>تالار نقاشی</b><small id="museumRoomName">تالار گرد</small></div><div class="museum-controls"><button id="museumHelp">راهنما</button><button id="exitMuseum" class="exit">خروج ×</button></div></div>
+ <div class="museum-viewport" id="museumViewport" tabindex="0" aria-label="تالار دایره‌ای؛ با کلیدهای چپ و راست یا کشیدن موس بچرخانید">
+  <div class="museum-world" id="museumWorld">
+   <div class="rotunda-floor"></div><div class="rotunda-ceiling"></div>
+   <div class="rotunda-wall"></div><div class="rotunda-ornament"></div>
+   <div class="rotunda-columns" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+   <div class="wall-art rotunda-art" id="leftArt"></div><div class="wall-art" id="rightArt" hidden></div>
+   <div class="rotunda-center"><span>✦</span><b>تالار نقاشی</b><small>گنجینه‌ای از رنگ و خاطره</small></div>
+  </div>
+  <div class="museum-vignette"></div>
+  <div class="museum-crosshair">✧</div>
+ </div>
+ <div class="museum-bottom"><div class="move-hint">چرخش تالار: ← → یا کشیدن موس</div><div class="museum-actions"><button id="turnLeft">↶</button><button id="moveForward">↑</button><button id="turnRight">↷</button><button id="moveBack">↓</button></div><span id="museumProgress">تالار گرد</span></div>
+ <div class="museum-help" id="museumHelpPanel"><button id="closeHelp">×</button><h3>راهنمای بازدید</h3><p>تالار را با کلیدهای چپ و راست یا کشیدن موس بچرخانید. روی هر قاب کلیک کنید تا اثر را کامل و با جزئیات ببینید.</p><p>در موبایل از دکمه‌های پایین صفحه یا کشیدن صفحه برای چرخاندن تالار استفاده کنید.</p></div>
+</div>
+
+<!-- artwork viewer -->
+<div class="viewer" id="viewer" aria-hidden="true"><button class="viewer-close" id="viewerClose">×</button><div class="viewer-stage" id="viewerStage"><img id="viewerImage" alt=""></div><div class="viewer-info"><h3 class="nastaliq" id="viewerTitle"></h3><p id="viewerDescription"></p><div class="viewer-tools"><button id="zoomOut">−</button><button id="zoomIn">＋</button><button id="rotateImage">چرخش</button><button id="resetImage">بازنشانی</button></div></div></div>
+
+<!-- Admin -->
+<div class="admin-backdrop" id="adminBackdrop"></div>
+<aside class="admin-drawer" id="adminDrawer" aria-hidden="true">
+ <div class="admin-head"><div><span class="eyebrow">PRIVATE WORKSPACE</span><h2>پنل مدیریت موزه</h2></div><button id="adminClose" class="icon-close">×</button></div>
+ <div id="adminLogin" class="admin-login"><p>برای مدیریت آثار وارد شوید.</p><label>رمز محلی مدیر</label><input type="password" id="localPin" placeholder="رمز مدیر"><button class="primary-btn" id="localLogin">ورود به پنل</button><p class="security-note">حالت محلی برای ویرایش روی همین مرورگر است. برای ورود امن و همگام‌سازی عمومی، تنظیمات Supabase را تکمیل کنید.</p><button class="text-btn" id="cloudLoginToggle">ورود آنلاین با Supabase</button><div id="cloudLogin" hidden><label>ایمیل مدیر</label><input id="cloudEmail" type="email" placeholder="admin@example.com"><label>رمز عبور</label><input id="cloudPassword" type="password"><button class="primary-btn" id="cloudLoginButton">ورود آنلاین</button></div></div>
+ <div id="adminContent" hidden>
+  <div class="admin-tabs"><button class="tab active" data-tab="artworks">آثار</button><button class="tab" data-tab="texts">متن‌ها</button><button class="tab" data-tab="layout">چیدمان</button><button class="tab" data-tab="publish">انتشار</button></div>
+  <section class="tab-panel active" id="tab-artworks"><div class="admin-section-title"><h3>مدیریت مجموعه</h3><span id="artCount">۷ اثر</span></div>
+   <form id="artForm"><input type="hidden" id="artId"><label>تصویر اثر</label><input type="file" id="artFile" accept="image/jpeg,image/png,image/webp"><div class="file-preview" id="filePreview">پیش‌نمایش تصویر</div><label>نام اثر (۱ تا ۳ کلمه)</label><input id="artTitle" required maxlength="55" placeholder="مثلاً سکوت باران"><label>توضیح کوتاه</label><textarea id="artDescription" rows="2" maxlength="180" placeholder="توضیحی کوتاه درباره اثر"></textarea><label>تالار</label><select id="artRoom"><option>تالار نخست</option><option>تالار دوم</option><option>تالار سوم</option></select><div class="form-actions"><button class="primary-btn" type="submit">ذخیره اثر</button><button class="secondary-btn" type="button" id="cancelEdit">پاک‌کردن فرم</button></div></form>
+   <div class="artwork-admin-list" id="artworkAdminList"></div>
+  </section>
+  <section class="tab-panel" id="tab-texts"><h3>متن‌های سایت</h3><label>نام موزه</label><input id="editSiteName"><label>تیتر اصلی</label><input id="editHeroTitle"><label>زیرتیتر</label><textarea id="editHeroSubtitle" rows="2"></textarea><label>متن درباره هنرمند</label><textarea id="editAbout" rows="4"></textarea><label>متن تماس</label><textarea id="editContact" rows="2"></textarea><label>ایمیل</label><input id="editEmail" type="email"><button class="primary-btn" id="saveTexts">ذخیره متن‌ها</button></section>
+  <section class="tab-panel" id="tab-layout"><h3>چیدمان گالری</h3><p class="muted">در گالری اصلی قاب‌ها را با ماوس بکشید و در جای دلخواه رها کنید. ترتیب جدید ذخیره می‌شود.</p><button class="secondary-btn" id="resetOrder">بازگردانی ترتیب اولیه</button><label>اندازه نمایش</label><select id="adminScale"><option value="25">۲۵٪</option><option value="50">۵۰٪</option><option value="75">۷۵٪</option><option value="100">۱۰۰٪</option><option value="125">۱۲۵٪</option><option value="150">۱۵۰٪</option></select></section>
+  <section class="tab-panel" id="tab-publish"><h3>پشتیبان‌گیری و انتشار</h3><p class="muted">پشتیبان محلی را دانلود کن تا عکس‌ها و متن‌ها را نگه داری. برای نمایش تغییرات در همه دستگاه‌ها، اتصال Supabase لازم است.</p><button class="primary-btn" id="exportBackup">دریافت نسخه پشتیبان</button><label class="import-label">بازیابی نسخه پشتیبان<input type="file" id="importBackup" accept="application/json"></label><div class="cloud-status" id="cloudStatus">ذخیره‌سازی: محلی</div><button class="danger-btn" id="adminLogout">خروج از مدیریت</button></section>
+ </div>
+ <div class="admin-foot">تالار نقاشی · مدیریت مجموعه آثار</div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="data.js"></script><script src="config.js"></script><script src="app.js"></script>
+</body></html>

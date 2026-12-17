@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320">
+<defs><linearGradient id="mud" x2="0" y2="1"><stop stop-color="#b99b70"/><stop offset=".48" stop-color="#a88a63"/><stop offset="1" stop-color="#806346"/></linearGradient><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="3" seed="13"/><feColorMatrix values=".42 0 0 0 .23 .34 0 0 0 .18 .19 0 0 0 .10 0 0 0 .30 0"/></filter></defs>
+<rect width="480" height="320" fill="url(#mud)"/>
+<g stroke="#624a32" stroke-width="4" stroke-linejoin="round" opacity=".64">
+<path d="M-8 8 L103 4 108 12 104 79 94 84 0 78Z" fill="#b69a72"/><path d="M111 7 L236 2 242 13 234 80 115 84 108 74Z" fill="#9d805b"/><path d="M246 5 L366 8 371 17 363 80 245 82 239 70Z" fill="#b79a70"/><path d="M376 7 L488 3 484 82 376 78 369 17Z" fill="#927653"/>
+<path d="M-8 91 L75 87 83 98 78 164 0 170Z" fill="#987b56"/><path d="M84 89 L208 88 214 96 208 164 86 171 78 158Z" fill="#b99c73"/><path d="M218 88 L337 87 344 97 338 165 216 168 211 98Z" fill="#a88a62"/><path d="M348 90 L488 86 482 169 349 166 342 99Z" fill="#b2956c"/>
+<path d="M-8 180 L123 174 128 185 120 251 0 257Z" fill="#b3966d"/><path d="M132 177 L249 175 256 184 248 252 130 255 124 187Z" fill="#947653"/><path d="M263 177 L386 175 390 185 384 252 263 256 255 187Z" fill="#b89a70"/><path d="M397 178 L488 180 483 257 395 252 388 187Z" fill="#9d805b"/>
+<path d="M-8 267 L88 262 96 272 90 329 0 325Z" fill="#967653"/><path d="M103 265 L226 263 232 274 224 328 100 324 94 273Z" fill="#b99b70"/><path d="M240 264 L356 262 365 273 356 327 238 326 231 274Z" fill="#9f815d"/><path d="M374 265 L488 264 483 327 371 324 365 273Z" fill="#b99a70"/>
+</g>
+<g fill="none" stroke="#4e3927" stroke-width="3" opacity=".7"><path d="M44 15l-7 19 12 15-9 22 13 10M183 18l-14 18 8 18-12 19M305 101l-9 16 13 12-12 20M54 191l11 17-8 18 13 18M300 190l-12 20 8 16-15 18M423 275l-12 12 8 16-10 17"/></g>
+<g fill="#60482f" opacity=".45"><path d="M94 77l15-5-7 15-14 3zM234 160l14-7-3 14-13 2zM376 247l18-4-9 14-13-2zM68 252l12-5-5 14-12 3z"/></g>
+<rect width="480" height="320" filter="url(#grain)" opacity=".34"/>
+</svg>
